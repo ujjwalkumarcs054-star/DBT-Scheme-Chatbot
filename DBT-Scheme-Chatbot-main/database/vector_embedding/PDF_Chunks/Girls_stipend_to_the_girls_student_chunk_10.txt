@@ -1,0 +1,11 @@
+And then Student has to click again the Apply Online Button to apply for the
+Girls Stipend to the Girls Students of classes XI & XII Scheme. And again, Student
+has to click on Enroll button in the other Section to enroll in Girls Stipend to the
+Girls Students of classes XI & XII for Secondary Education.
+
+Secondary Education C7CAQ Girls Stipend for class XI & XII
+Then again, a page will arrive with all the preview details of the above scheme.
+And in that, Student have to click on Proceed Button.
+Girls Stipend to the girls students XI & XII
+
+Scheme Enrollment Form and its Submission

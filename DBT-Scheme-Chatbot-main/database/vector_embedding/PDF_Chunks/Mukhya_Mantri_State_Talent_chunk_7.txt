@@ -1,0 +1,10 @@
+These fields are optional but Bank Account No. and IFS Code are mandatory. Enter the bank
+account no., IFS Code, tick the declaration and click on Save.
+Clicking on Save, below shown page will appear. Fill up all mandatory fields and upload required
+documents.
+For photograph, only image file (jpg, jpeg etc.) upto 2 MB is allowed. For all other documents,
+only PDF upto 2 MB is allowed.
+Page | 8
+
+On successful submission, acknowledgement slip will be generated.
+Page | 9

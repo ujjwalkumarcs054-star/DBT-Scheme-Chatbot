@@ -1,0 +1,12 @@
+BMS Student Level Maker
+Manual
+User Manual for Beneficiary Management System for Scheme “One-
+time financial support for economically weaker meritorious SC
+students”
+BMS Student Level Maker Manual
+Live / Production URL: https://bms.tripura.gov.in/bms/
+1.User Registration & Login:
+There are 3 types of Login module in BMS portal, i.e., Citizen Login, Department
+Login & Admin Login which Student/beneficiary will find after visiting the
+URL: https://bms.tripura.gov.in/bms/. After visiting this URL, Student has to click
+the Citizen Login option:

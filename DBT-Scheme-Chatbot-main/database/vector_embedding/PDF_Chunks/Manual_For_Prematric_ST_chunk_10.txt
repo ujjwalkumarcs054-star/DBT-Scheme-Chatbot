@@ -1,0 +1,3 @@
+Click
+If name is found then Select the name which will display personal details and
+address details fetched from Ration Card database.

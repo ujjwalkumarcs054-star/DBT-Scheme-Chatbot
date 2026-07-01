@@ -1,0 +1,15 @@
+Matric Scholarship.
+Supporting Documents:
+1. As BMS is ration card based system, only (a) Clause above may be considered. System
+will capture the RC No. and map beneficiary with RC member ID. No need to upload
+document.
+2. Following Documents required to be uploaded:
+• SC Certificate
+• Income Certificate from SDM/DCM
+• Bachelor Degree Marksheet
+• Master Degree Marksheet
+• Class X marksheet (Mandatory)
+• Class XII marksheet (Optional)
+• Diploma marksheet (Optional)
+• Acknowledgement copy of NSP Application (Mandatory)
+• Previous Course Marksheet (Mandatory)

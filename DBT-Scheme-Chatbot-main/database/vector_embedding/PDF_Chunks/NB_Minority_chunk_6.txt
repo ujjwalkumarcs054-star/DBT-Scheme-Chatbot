@@ -1,0 +1,7 @@
+2. Apply on Departmental Schemes:
+After Login, Citizen will view the Home Page of BMS portal where all list of on-
+boarded Govt. DBT Scheme of MINORITY Welfare will appear in other section of
+the available department. Citizen now from the list, have to select their particular
+department Schemes i.e. “Financial Assistance to poor MINORITY patient under
+Nucleus Budget Scheme (FY 2024/25)” with scheme code “CMUDH” in which
+he/she will have to apply and have to click the Enroll button.

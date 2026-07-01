@@ -1,0 +1,23 @@
+(4 Mother’s Name § Gender
+6 Social Category T__[DateofBinh
+8 District 9 Sub-division
+10 Block ul GP/Ward/VC
+12 Pin Code 13 Bank Account No.
+14 Name as per Bank Passbook 15 Bank Name
+16 IFS Code 17 Photograph
+Scheme Specilic Fields
+18. Institution Name e (master list of 19 Name of Institute (only for Other)
+institutes in Tripura / Other
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+
+Date of Admission 21 Date of Commencement of the Course

@@ -1,0 +1,8 @@
+no./email ID and One Time Password (OTP) sent to his/her
+mobile/email to get access to his/her personal profile. First, he/she
+needs to complete his/her profile by entering Ration Card no. and
+selecting corresponding ration card member details in the portal. After
+completing profile, he/she will be able to fill-up the application form.
+The online form is divided into 3 sections viz. a) Personal Information, b)
+Bank Account Information and c) Scheme Specific Information.
+a) Personal Information: The following information of the applicant will

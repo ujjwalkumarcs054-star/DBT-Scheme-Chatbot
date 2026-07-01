@@ -1,0 +1,10 @@
+6. Scheme Enrolment
+Enter the 12 Digit Ration card number and click on search System will search
+the Ration Card database and display the list of family members found in the
+given Ration Card. Maker (INO) needs to Select Student’s name from the list of
+members.
+Clic
+k
+If name is found then Select the name which will display personal details and
+address details fetched from Ration Card database.
+Page | 17

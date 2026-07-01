@@ -1,0 +1,4 @@
+search System will search the Ration Card database and display the list of
+family members found in the given Ration Card. Maker (INO) needs to Select
+Student’s name from the list of members.
+Click

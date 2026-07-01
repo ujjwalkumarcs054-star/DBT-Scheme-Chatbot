@@ -1,0 +1,19 @@
+mobile number/Email Id One OTP will be sent to the given mobile number Create a new Password /Change the Password.
+
+Scheme Selection
+
+Select Scheme (schemes of concern welfare department) from the Dropdown.
+
+Select Office
+
+Office name will be the Department name of the concern Maker , Now Click on Select Button.
+
+Application Submission
+
+Go to Menu on Top left corner right below the emblem.
+
+Assisted Mode Form
+
+Click on ASSISTED MODE FORM from menu.
+
+Scheme Enrolment

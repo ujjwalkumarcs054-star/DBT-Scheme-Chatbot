@@ -1,0 +1,13 @@
+5. Assisted Mode Form
+Click on ASSISTED MODE FORM from menu.
+Click
+
+6. Scheme Enrolment
+To start the Enrollment, Maker (INO) needs to enter the 12 Digit Ration card
+number first. After entering the RC number Click on Search. System will
+search the Ration Card database and display the list of family members found
+in the given Ration Card. Maker (INO) needs to Select Student’s name from the
+list of members.
+Click
+If name is found then Select the name which will display personal details and
+address details fetched from Ration Card database.

@@ -1,0 +1,42 @@
+aca
+ot JN
+ee °
+
+
+Renewal
+SLNo | Field SI.No | Field
+
+Common Fields
+
+ 
+
+1 BMS Application ID (fetch below fields in editable manner)
+
+2 Name 3 Father’s Name
+
+4 Mother’s Name 5 Gender
+
+6 Social Category 7 Date of Birth
+
+8 District 9 Sub-division
+
+10 Block ll GP/Ward/VC
+
+12 Pin Code 13 Bank Account No.
+
+14 Name as per Bank Passbook 1S Bank Name
+
+16 IFS Code 17 Photograph
+
+Scheme Specific Fields
+
+18. Institution Name (master list of 19 Name of Institute (only for Other)
+
+institutes in Tripura / Other
+
+ 
+ 
+ 
+ 
+
+Date of Admission Date of Commencement of the Course

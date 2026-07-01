@@ -1,0 +1,3 @@
+So for fresh enrolment enter the 12 Digit Ration card number and click on search System will search the Ration Card database and display the list of family members found in the given Ration Card. Maker (Department level officer) needs to Select Beneficiary’s name from the list of members.
+
+If name is found then Select the name which will display personal details and address details fetched from Ration Card database.

@@ -1,0 +1,10 @@
+If name is found then Select the name which will display personal details and
+address details fetched from Ration Card database.
+These fields (Personal Details, Address Details) are optional no need to fill up.
+tick the declaration and click on Save.
+
+Click
+After Clicking on Save below shown page will appear. Fill up all mandatory
+fields (Basic Info, Address Area, Account Information, Scheme Specific
+Document Area and Scheme Payment Related Information) some details are
+already fetched from RC next upload required documents.

@@ -1,0 +1,4 @@
+So for fresh enrollment enter the 12 Digit Ration card number and click on
+search System will search the Ration Card database and display the list of
+family members found in the given Ration Card. Maker (INO) needs to Select
+Student’s name from the list of members.

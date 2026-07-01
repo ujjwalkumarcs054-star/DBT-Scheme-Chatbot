@@ -1,0 +1,39 @@
+2. May fetch SC certificate from e-District application when integrated. Meanwhile SC certificate may be uploaded.
+
+3. Progress report / Marksheet.
+
+4. Bank passbook
+
+Online Form:
+
+1st Time
+
+Renewal
+
+Supporting Document for Renewal: -
+
+Marksheet
+
+Bank Passbook (optional)
+
+2) Scheme: Boarding House Stipend
+
+Eligibility:
+
+Domicile of Tripura.
+
+Belongs to SC community.
+
+Studying in Class VI to XII and admitted to a Boarding House.
+
+Benefits (monthly):
+
+Rs. 65/- per day for max. 322 days.
+
+Proposed Workflow:
+
+Maker: HM OR SDWO
+
+Checker: DWO
+
+Approver: SC Welfare Department

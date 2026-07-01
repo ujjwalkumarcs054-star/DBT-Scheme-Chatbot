@@ -1,0 +1,14 @@
+Nal Jal Mitra – Short term Training
+Supporting Document:
+1. As BMS is ration card-based system, only (a) Clause above may be considered.
+System will capture the RC no. and map beneficiary with RC member ID. No need to
+upload document.
+2.Following Documents required to be uploaded
+• Ration Card (Optional)
+• Training Attendance Sheet (Mandatory)
+• Training Result Sheet (Mandatory)
+• Work Order of the Training (Mandatory)
+
+ASSISTED MODE:-Entry Process for
+Department Level Nodal Officer
+(Maker) Manual

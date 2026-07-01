@@ -1,0 +1,13 @@
+4 Mother’s Name 5 Gender
+6 Social Category 7 Date of Birth
+8 District 9 Sub-division
+10 Block 11 GP/Ward/VC
+12 Pin Code 13 Bank Account No.
+14 Name as per Bank Passbook 15 Bank Name
+16 IFS Code 17 Photograph
+Scheme Specific Fields
+18 Closure on (Dropdown – values: 19 Age (auto-calculate based on DoB)
+Maturity / Pre-Maturity / Death)
+20 Claim Amount
+The amount will be credited in the bank account details given on the online form (sl. no. 13 to 16) as
+mentioned on in the table above. Payment will be done through NACH mode from BMS.

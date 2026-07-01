@@ -1,0 +1,9 @@
+a) Personal Information: The following information of the applicant will
+be collected. Some of the fields will be fetched from profile automatically.
+i. Applicant’s Name
+ii. Father's Name
+iii. Mother’s Name
+iv. Gender
+v. Social Category
+vi. Date of Birth
+Page 2 of 5

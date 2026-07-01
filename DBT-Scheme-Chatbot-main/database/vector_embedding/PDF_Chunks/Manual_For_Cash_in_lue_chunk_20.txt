@@ -1,0 +1,3 @@
+5.View/Print Acknowledgement Slip:
+After Final Submission Applicant can view a Dashboard where he/she
+can view or print his/her Acknowledgement Slip.

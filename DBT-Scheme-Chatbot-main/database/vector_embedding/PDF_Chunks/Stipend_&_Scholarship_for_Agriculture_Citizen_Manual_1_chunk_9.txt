@@ -1,0 +1,8 @@
+through the Beneficiary Management System (BMS) Portal at https://bms.tripura.gov.in,
+from the ‘Citizen’ link available on the home page.
+3) Is Ration Card Number is Mandatory to apply on this Scheme?
+ YES. Ration Card number is mandatory to apply for this scheme to verify that the student
+is domiciled in Tripura. If auto-generated information fetched from RC Number is
+wrong, the Student can edit and correct the information like Guardian Name,
+Address, etc before applying for the scheme.
+4) Are all Colleges Students of nominated TBJEE can apply on this Scheme?

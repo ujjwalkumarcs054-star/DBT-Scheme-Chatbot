@@ -1,0 +1,7 @@
+or not. If not then Student must visit their particular bank branch and rectify their account-
+related error before applying to this scheme.
+6) What will happen if any application has Defected?
+ If any student during apply provide any incorrect data or document Checker may defect
+that application. In this case, a message with a link will come to the registered mobile
+number and email with a subject/message on which data is to be correct. Then Student will
+click on that link and provide the correct data as per requirement.

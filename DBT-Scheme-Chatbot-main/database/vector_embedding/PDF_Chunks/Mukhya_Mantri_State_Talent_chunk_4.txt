@@ -1,0 +1,10 @@
+Scheme specific notification, guidelines, FAQ etc. can be downloaded from here.
+Mukhya Mantri State Talent Search Programme
+Click on ‘Enroll’ button. This will open a page with scheme details.
+Click on ‘Proceed’ to continue.
+First time user shall click on “New User? Register” button to get registered on BMS portal.
+Page | 3
+
+Enter full name, email id and mobile no. and click on Next.
+BMS portal will send OTP to the given email id and mobile no.
+Page | 4

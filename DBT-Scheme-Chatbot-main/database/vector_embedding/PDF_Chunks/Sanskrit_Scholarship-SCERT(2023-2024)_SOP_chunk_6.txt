@@ -1,0 +1,2 @@
+Basic Info & Scheme Payment Info page & now Student will click the proceed
+button.

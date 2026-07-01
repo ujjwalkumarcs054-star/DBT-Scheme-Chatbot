@@ -1,0 +1,7 @@
+Clicking on Yes, applicant has to enter the 12-digit Ration Card
+No. and Search. System will search the Ration Card database
+and display the list of family members found in the given Ration
+Card. The applicant needs to select his/her name from the list of
+members.
+If name is found then ‘Select’ the name which will display personal
+details and address details fetched from Ration Card database.

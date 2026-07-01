@@ -1,0 +1,7 @@
+2. Apply on Departmental Schemes:
+After Login, Student will view the Home Page of BMS portal where all list of on-
+boarded Govt. DBT Scheme of Secondary Education will appear in Education
+section of the available department. Student now from the list, have to select
+their particular department Schemes i.e. “Free Textbook for BPL Students of
+Class IX & X” with scheme code “CPML4” in which he/she will have to apply
+and have to click the Enrol button.

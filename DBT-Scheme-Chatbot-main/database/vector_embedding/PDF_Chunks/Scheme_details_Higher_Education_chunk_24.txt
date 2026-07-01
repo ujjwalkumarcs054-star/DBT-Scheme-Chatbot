@@ -1,0 +1,10 @@
+12 Pin Code 13 Bank Account No.
+14 Name as per Bank Passbook 15 Bank Name
+16 IFS Code 17 Photograph
+Scheme Specific Fields
+18. Institution Name (list of institutes 19 Name of Institute (only for Other)
+under HE / Other)
+20 Date of Admission 21 Date of Commencement of the
+Course
+22. Course Name 23 Expected date completion of the
+Course

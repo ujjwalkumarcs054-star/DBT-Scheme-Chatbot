@@ -1,0 +1,8 @@
+Click
+After Clicking on Save below shown page will appear. Fill up all mandatory
+fields (Basic Info, Address Area, Account Information, Scheme Specific
+Information Area Like Name of the Hostel Name ,Name of School Where
+Superintendent are posted and select the Hostel name from the drop down
+and fill the Intake capacity /Strength/ Total Student and Number of Student
+present in this month are Posted and Scheme Payment Related Information)
+some details are already fetched from RC next upload required documents.

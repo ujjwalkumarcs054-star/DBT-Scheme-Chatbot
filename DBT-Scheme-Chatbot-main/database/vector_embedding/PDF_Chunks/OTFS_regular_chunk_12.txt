@@ -1,0 +1,5 @@
+the department. By clicking the “view more” button applicant can also view
+his/her uploaded documents.
+Now after clicking the checkbox of applicant final confirmation, Student can go
+for Final Submit or Previous (if any changes required on previous page) button.
+Application submission will complete after clicking the Final Submit button.

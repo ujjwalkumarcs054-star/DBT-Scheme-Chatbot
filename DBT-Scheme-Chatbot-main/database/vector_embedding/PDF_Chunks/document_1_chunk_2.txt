@@ -1,0 +1,4 @@
+3) Income certificate issued by SDM/DCM/DC/SDWO/DWO. (pdf format)
+[Mandatory]
+4) Photograph (image format i.e. png/jpeg/png). [Mandatory]
+5) Bank Passbook (pdf format). (optional)

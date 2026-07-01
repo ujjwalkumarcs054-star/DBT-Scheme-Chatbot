@@ -1,0 +1,11 @@
+Scheme Name: Stipend for ITI Training
+Eligibility (as per guidelines):
+SL No. Eligibility Criteria
+1. Domicile of Tripura.
+2. Pursuing ITI Course from any Govt.ITI institute in Tripura.
+3. Not availing any benefit from any other stipend/scholarship Scheme.
+Supporting Documents:
+1. As BMS is ration card based system, only (a) Clause above may be considered. System
+will capture the RC no. and map beneficiary with RC member ID. No need to upload
+document.
+2. Photograph.

@@ -1,0 +1,21 @@
+5.Work Flow:
+1. Maker: Candidates
+2. Checker: Nodal Officer2, PWD (R&B)
+3. Approver: Nodal Officer 1, PWD (R&B)
+6. Supporting Documents (To be uploaded):
+1. System will capture RC no and map beneficiary with RC Member ID No. No need to
+upload document.
+2. Degree/ Diploma Pass Certificate.
+3. NATS Registration
+4. PRTC
+5. Caste Certificate, if any
+6. Passport size Photograph
+7. Online Form:
+Sl No. Field Sl No. Field
+COMMON FIELD
+1. Ration Card
+2. Name 3. Father’s name
+4. Mother’s name 5. Gender
+6. Social Category 7. Date of birth
+8. District 9. Sub-division
+10. Block/MC 11. GP/Ward/VC

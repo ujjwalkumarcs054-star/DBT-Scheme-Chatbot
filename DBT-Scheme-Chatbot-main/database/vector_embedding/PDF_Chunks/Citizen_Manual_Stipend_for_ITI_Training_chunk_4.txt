@@ -1,0 +1,7 @@
+2. Apply on Departmental Schemes:
+After Login, Student will view the Home Page of BMS portal where all list of on-
+boarded Govt. DBT Scheme of Industries & Commerce Department will appear in
+Industry & Commerce Section of the available department. Student now from the
+list, have to select their particular department Schemes i.e. “Stipend for ITI
+Training” with scheme code “C0KPI” in which he/she will have to apply and have
+to click the Enroll button.

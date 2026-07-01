@@ -1,0 +1,20 @@
+Supporting Documents for online applications:
+1. As BMS is ration card based system, verifying with RC database will confirm
+domicile status. No need to upload document.
+2. Result published by SCERT
+3. Bank passbook.
+Online form:
+SI.No. Field SI. No. Field
+Scheme specific fields
+1. Ration card no./Aadhaar 12. Father's name
+No.
+2. Name 13. Gender
+14. Date of Birth
+3. Mother's name
+4. Socialcategory 15. Sub-division_
+5. Disrict 16. GP/Ward/VC
+6. Block 17. Bank Account No.
+7. Name as per Bank 18 Bank name
+Passbook
+8. IFS Code 19. |Photograph
+9. School situated in district 20. School situated in

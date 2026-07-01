@@ -1,0 +1,37 @@
+5. View/Print Acknowledgement Slip:
+After Final Submission Applicant can view a Dashboard where he/she can view or
+print his/her Acknowledgement Slip.
+
+pea e tu our ent sco
+Govt. of Tripura
+
+ 
+
+SPRINT
+Acknowledgement Slip
+Application ID 0000000161022
+scheme Name State Run Stipend and Scholarship Agriculture
+Full Name Nikkan Dey
+
+Name as per RC
+
+RC Member ID
+EmailiD nikkandey@outlook.com
+
+Mobile No 7005324538
+
+Father/Guardian Name Ashutosh dey
+
+Mother Name simul dey
+
+Gender M
+
+Social Category others
+
+Date f Birth 13/03/1990
+
+District Gomati
+
+Subdvision Udaipur
+
+Block Udaipur Municipal Council

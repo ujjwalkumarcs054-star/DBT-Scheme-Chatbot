@@ -1,0 +1,13 @@
+16 IFS Code 17 Photograph
+Scheme Specific Fields
+18. Applying for (Stipend / Scholarship) 19 Institution Name (a). College of
+Veterinary Sciences & Animal Husbandry,
+R.K. Nagar. West Tripura (b). College of
+Veterinary Sciences & Animal Husbandry,
+Selesih, Mizoram. (c) College of
+Veterinary Sciences & Animal Husbandry,
+Jalukie, Nagaland (d) Others.
+20 Other Institute Name (only of others 21 Course Name (BVSc & AH (fixed))
+selected in sl. no. 19)
+22. Rank in TBJEE 23 Year of Passing TBJEE
+24 Date of Admission 25 Studying in Year (1st / 2nd / 3rd /4th /5th)

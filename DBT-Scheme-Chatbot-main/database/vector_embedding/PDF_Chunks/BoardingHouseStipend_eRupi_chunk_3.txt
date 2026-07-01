@@ -1,0 +1,4 @@
+Scheme Specific Fields
+20 School Name 21 Present Class
+22 Attendance ID (last 8 digit of
+Aadhaar No.)

@@ -1,0 +1,9 @@
+One- time Financial Support for ST
+students(Regular)
+Supporting Documents:
+1. As BMS is ration card based system, only (a) Clause above may be considered.
+System will capture the RC No. and map beneficiary with RC member ID. No need to
+upload document.
+2. Following Documents required to be uploaded:
+ Marksheet of class X
+ Marksheet of Class XII

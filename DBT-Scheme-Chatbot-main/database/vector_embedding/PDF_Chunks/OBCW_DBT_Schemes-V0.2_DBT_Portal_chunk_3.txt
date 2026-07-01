@@ -1,0 +1,13 @@
+OBC Welfare Dept.
+Supporting Documents:
+1. May fetch OBC certificate from e-District application when integrated. Meanwhile, OBC
+certificate to be uploaded.
+2. May fetch income certificate from e-District application when integrated. Meanwhile,
+income certificate to be uploaded.
+3. Medical history (prescription from Govt. hospital, medicine bills, diagnostic bills etc.) or
+referral to outside State for better treatment.
+4. A declaration certifying that the applicant is not covered under Ayushman Bharat scheme.
+Online Form:
+Sl. No. Field Sl. No. Field
+Common Fields
+1 Ration Card No.

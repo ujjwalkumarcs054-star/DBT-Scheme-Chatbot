@@ -1,0 +1,7 @@
+1. User Details must include below information
+a. Name (as per Aadhaar)
+b. Designation
+c. HRMS Beneficiary Code
+d. Email
+e. Mobile No.
+Page 2 of 2

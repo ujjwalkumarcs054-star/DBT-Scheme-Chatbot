@@ -1,0 +1,7 @@
+9. School situated in district 20. School situated in
+block/MC
+10. School name (filtered by 21. Marks obtained in Sanskrit
+Scholarship Examination
+block/MC)
+11. Total Examination Marks 22. Marks percentage (auto
+calculate)

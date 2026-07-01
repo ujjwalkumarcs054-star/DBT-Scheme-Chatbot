@@ -1,0 +1,6 @@
+5. Beneficiary list will be displayed with 2 options, View Application to check the application
+details along with uploaded supporting documents. Raise query is for making the application
+defective or reject due to improper application data. Defective applications will be returned
+to the maker login for making correction and resubmission. Rejected application cannot be
+resubmitted. So, be careful while Rejecting any application.
+6. Applicant’s bank details are sent for Bank Account validation first. Initially the Bank Account

@@ -1,0 +1,7 @@
+On successful OTP authentication, you will be entered into the system to fill-up online
+application form
+Applicant has to enter the 12-digit Ration Card No. and Search. System will search the
+Ration Card database and display the list of family members found in the given Ration Card.
+The applicant needs to select his/her name from the list of members.
+Note: - In Tripura Ration Card database, ration card no. is 12 digit no. and ration card
+member id is 14 digit no. If the no. printed on Ration Card is not in this format, the proper

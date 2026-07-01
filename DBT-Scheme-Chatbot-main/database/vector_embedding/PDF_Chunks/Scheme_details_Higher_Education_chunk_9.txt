@@ -1,0 +1,5 @@
+d) Maker: Student
+e) Checker: Nodal Officer, Higher Education.
+f) Approver: Joint Director, Higher Education.
+To be pushed by the approver to the DDO of Higher Education for payment through
+CTOS.

@@ -1,0 +1,13 @@
+2. Account no. matches with the no. given in online
+3 Bank Passbook form.
+3. IFS Code matches with the code given in online form.
+1. Invoice is in the name of the applicant or his/her
+parents
+2. Duly signed by the Principal / Head of the Institute.
+3. GST amount(s) and type i.e., SGST & CGST OR
+IGST match with the entered data in the online form.
+4 Tax Invoice / Bill 4. Invoice amount matches with the invoice amount
+entered in online form.
+5. Given Proprietor Name matches with Legal Name of
+Business and Shop Name matches with Trade Name
+as per GST site

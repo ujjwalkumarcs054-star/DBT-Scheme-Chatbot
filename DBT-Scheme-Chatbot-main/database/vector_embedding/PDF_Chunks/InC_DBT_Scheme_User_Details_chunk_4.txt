@@ -1,0 +1,16 @@
+Online Form:
+Sl. No. Field Sl. No. Field
+Common Fields
+I Ration Card No.
+2 Name J Father's Name
+4 Mother's Name 5 Gender
+6 Social Category 7 Date of Birth
+8 District 9 Sub-division
+lt
+10 Block GP/Ward/VC
+t2 Pin Code 13 Bank Account No.
+t4 Name as per Bank Passbook t5 Bank Name
+L6 IFS Code l7 Photograph
+Scheme Specific Fields
+18 NCVT MIS Registration No. T9 Name of the Institute
+Page I of 2

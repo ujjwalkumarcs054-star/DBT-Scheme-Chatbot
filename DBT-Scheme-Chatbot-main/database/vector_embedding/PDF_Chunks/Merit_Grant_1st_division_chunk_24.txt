@@ -1,0 +1,9 @@
+Enrolment (Renewal):
+Enter the 12-digit Ration Card No. of the student and Click onFetch Previous
+Application. If the student applied for the same Scheme previous year then
+details will be fetched from database automatically
+Click
+Now maker need to recheck his/her details and if any mandatory field is
+missing then fill up the same. Most importantly upload the Bonafied certificate
+issued by the School and other mandatory supporting documents the class and
+other required details.

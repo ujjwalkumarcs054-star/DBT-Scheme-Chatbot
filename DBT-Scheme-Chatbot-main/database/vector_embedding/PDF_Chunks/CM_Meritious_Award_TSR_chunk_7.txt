@@ -1,0 +1,11 @@
+1) Fetch Previous Application (Renewal/Checking Student’s previous
+year application).
+2) Search (Fresh Entry)
+1.1. Enrolment (Renewal):
+Enter the 12-digit Ration Card No. of the student and Click onFetch Previous
+Application. If the student applied for the same Scheme previous year then
+details will be fetched from database automatically.
+Clic
+Now maker need to recheck his/her details and if any mandatory field is
+missing then fill up the same. Most importantly upload the
+Marksheet,Bonafide certificate,Admit Card,Madhyamik Passing certificate

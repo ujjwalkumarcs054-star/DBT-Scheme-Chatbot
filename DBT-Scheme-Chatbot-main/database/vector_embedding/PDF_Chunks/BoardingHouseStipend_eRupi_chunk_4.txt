@@ -1,0 +1,9 @@
+• On entering RC No., system will fetch available data from RCDB for Sl. No. 2 to 11
+which can be edited.
+• Bank account information is kept to use in case e-RUPI fails. Need to review and
+confirm if this is required. If not then Sl. No. 13 to 16 may be removed.
+• As data will be entered by Hostel Superintendent so system will know the hostel name
+(office name) which is mapped to that user. So, no need to keep hostel name in the
+form.
+Supporting Documents:
+1. ST Certificate – fetch from e-District / DigiLocker; if not available then may upload.

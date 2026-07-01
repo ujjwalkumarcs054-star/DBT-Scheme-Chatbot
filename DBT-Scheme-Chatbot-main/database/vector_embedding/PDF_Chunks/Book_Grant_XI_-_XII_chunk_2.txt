@@ -1,0 +1,9 @@
+XII Science ₹. 1485/- PA ₹. 1085/- PA
+Supporting Documents:
+1. As BMS is ration card-based system, only (a) Clause above may be considered.
+System will capture the RC no. and map beneficiary with RC member ID. No need to
+upload document.
+2. Following Documents required to be uploaded:
+a) Bonafied certificate issued by the School
+b) BPL Ration Card
+c) Last passing Marksheet

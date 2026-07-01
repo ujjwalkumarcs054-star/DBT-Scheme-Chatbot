@@ -1,0 +1,3 @@
+7. Check application data in View Application.
+After checking if the applications are found to be correct and eligible then select all success and
+eligible beneficiaries by select all option and click the Freeze Beneficiary option.

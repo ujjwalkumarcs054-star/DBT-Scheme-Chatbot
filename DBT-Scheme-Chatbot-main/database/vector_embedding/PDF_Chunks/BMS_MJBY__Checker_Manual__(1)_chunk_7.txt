@@ -1,0 +1,5 @@
+It will show name as per RC and name as registered in Bank account side by side. If both the names
+assumed to be of the same person, click on Verify to enable the Check boxes for those applicants.
+
+Again, Go to Menu, click on Esign Verified Beneficiary List and check for the verified applicant.
+Now, The check boxes will be displayed so checker can select them and can freeze.

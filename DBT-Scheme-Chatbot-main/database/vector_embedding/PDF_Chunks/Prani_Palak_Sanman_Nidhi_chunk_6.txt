@@ -1,0 +1,9 @@
+N.B: Applicant can Click the “? View Group Rule” nearby Enrol button, which is
+provided to clarify the Group Rule of different Schemes of various Department
+where Student can apply maximum 1 Schemes from a particular Department
+Scheme list if Department have such provision.
+ASeRcDonDd Dareyp Eadrutmcaetinotn CMYJ3 Mukhyamantri Prani Palak Samman
+Nidhi
+Now, after enrolling in the particular Scheme, Beneficiary will view the Scheme
+Basic Info & Scheme Payment Info page & now Beneficiary will click the
+proceed button.

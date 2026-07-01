@@ -1,0 +1,17 @@
+iv. Invoice No.
+v. Invoice Date
+vi. Amount before Tax
+vii. GST Amount
+viii. Total Invoice Amount
+ix. Phone IMEI No.
+x. Name of the Shop
+xi. Name of Proprietor
+xii. Address of the Shop
+xiii. GSTIN No. of the Shop
+xiv. Upload scanned copy of the invoice countersigned by the
+College/Institute/University Head.
+STEP - III:
+After filling up all the details, an applicant will apply for the Grant under
+the scheme through the online platform. The system will generate an
+acknowledgement which can be used for future references.
+5.2 Role of College/Institute/University:

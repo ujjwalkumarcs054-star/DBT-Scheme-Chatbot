@@ -1,0 +1,8 @@
+Now Student has to register by clicking Register here where new specific field
+of registration will have to be filled up by them. They are:
+1. Full Name 2. Email ID 3. Mobile Number
+
+Now entering received OTP on registered Mobile Number the Student will
+register. And then in Home Page they will have to Login either through his
+Mobile Number or Email ID. They will have to enter the OTP received in
+registered Mobile No. or email ID.

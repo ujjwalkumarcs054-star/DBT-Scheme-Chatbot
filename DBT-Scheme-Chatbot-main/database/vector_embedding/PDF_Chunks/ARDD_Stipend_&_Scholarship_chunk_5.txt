@@ -1,0 +1,6 @@
+2. Apply on Departmental Schemes:
+After Login, Student will view the Home Page of BMS portal where all list of on-
+boarded Govt. DBT Scheme of ARDD will appear in Animal Resource Section. Student
+now from the list, have to select their particular department Schemes i.e. “ARDD -
+Scholarship and Stipend (Stipend for FY 2025-26)” with scheme code “COY40” in which
+he/she will have to apply and have to click the Enroll button.

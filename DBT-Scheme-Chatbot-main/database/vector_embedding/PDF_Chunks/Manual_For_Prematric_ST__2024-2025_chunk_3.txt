@@ -1,0 +1,7 @@
+BMS Maker Manual
+(Assisted Mode Form Submission
+Procedure)
+Live/ Production URL: https://bms.tripura.gov.in
+1. Login:
+Visit the Beneficiary Management System (Portal) over Internet at
+https://bms.tripura.gov.in and Click on

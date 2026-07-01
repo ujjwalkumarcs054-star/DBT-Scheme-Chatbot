@@ -1,0 +1,7 @@
+2. Apply on Departmental Schemes:
+After Login, Student will view the Home Page of BMS portal where all list of on-
+boarded Govt. DBT Scheme of OBC Welfare will appear in Education section of the
+available department. Student now from the list, have to select their particular
+department Schemes i.e. “Dr. B.R Ambedkar Gold Medal Award for OBC” with
+scheme code “CHJ3G” in which he/she will have to apply and have to click the
+Enroll button.

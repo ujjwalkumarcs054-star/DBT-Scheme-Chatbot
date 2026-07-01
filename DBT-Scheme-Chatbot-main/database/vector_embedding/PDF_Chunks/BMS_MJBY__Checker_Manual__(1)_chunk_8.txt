@@ -1,0 +1,8 @@
+12. Finally, when freezing is done, these applications need to be eSigned. Doing eSign will send
+the applications to the next level. To Esign, select the applications and click on ESign
+Beneficiary List Button. (To select the entire list click on the top most check box left side).
+13. Check the beneficiary list to be eSigned and if correct, click in eSign above.
+
+14. Agree to the declaration and click on Proceed.
+15. It will redirect to eSign platform. Enter your Aadhaar no., select Aadhaar OTP and click
+on Get OTP. An SMS will be sent to your Aadhaar linked mobile no.

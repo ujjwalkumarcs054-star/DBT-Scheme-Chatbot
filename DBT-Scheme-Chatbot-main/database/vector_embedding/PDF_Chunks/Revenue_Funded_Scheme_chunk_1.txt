@@ -1,0 +1,23 @@
+Revenue Funded Scheme (Training Programme for Bru)
+
+Supporting Document:
+
+As BMS is ration card-based system, only (a) Clause above may be considered. System will capture the RC no. and map beneficiary with RC member ID. No need to upload document.
+
+2.Following Documents required to be uploaded
+
+Result Sheet (Mandatory)
+
+Work Order (Mandatory)
+
+Approval Note to release the amount (Mandatory)
+
+ASSISTED MODE:-Entry Process for Department Level Nodal Officer (Maker) Manual
+
+BMS Maker Manual
+
+(Assisted Mode Form Submission Procedure)
+
+Live/Production URL:https://bms.tripura.gov.in/bms/
+
+Login:

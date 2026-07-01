@@ -1,0 +1,7 @@
+Fishermen to 15000 nos. of fishermen @ Rs.6000/ fisherman.
+Supporting Document:
+1. As BMS is ration card-based system, only (a) Clause above may be considered.
+System will capture the RC no. and map beneficiary with RC member ID. No need to
+upload document.
+2. Scheme Specific Document
+ Application Format

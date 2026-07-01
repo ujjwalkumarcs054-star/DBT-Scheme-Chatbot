@@ -1,0 +1,11 @@
+Click on ASSISTED MODE FORM from menu.
+
+Scheme Enrolment
+
+To start the Enrollment, Maker needs to enter the 12 Digit Ration card number first. After entering the RC number there are one options available to operate:-
+
+Search (Fresh Entry)
+
+Fresh Enrolment:
+
+As it has been found that the there is no application available with this ration card previously so the beneficiary will apply for the scheme first time (Fresh Application).

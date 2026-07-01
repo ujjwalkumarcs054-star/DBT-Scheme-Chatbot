@@ -1,0 +1,16 @@
+j) Maker: Student’s
+k) Checker: Nodal Officer, College
+l) Approver: Principal, College.
+To be pushed by the approver to the DDO of Higher Education for payment through
+CTOS.
+Workflow 2 (for the colleges beyond Higher Education)
+d) Maker: Student’s
+e) Checker: Nodal Officer, Higher Education.
+f) Approver: Joint Director, Higher Education.
+To be pushed by the approver to the DDO of Higher Education for payment through
+CTOS.
+Supporting Documents:
+7. Last Exam passed Marksheet.
+8. Students Bonafide Certificate.
+9. Ration Card photocopy.
+10. Bank Passbook photocopy

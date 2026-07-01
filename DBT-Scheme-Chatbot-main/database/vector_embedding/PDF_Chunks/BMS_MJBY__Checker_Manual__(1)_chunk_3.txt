@@ -1,0 +1,7 @@
+Validation status column will be Pending (). After receiving response from Bank, the status
+changes to Success or Error Description (eg. A/c Blocked or Frozen (A/c Blocked or Frozen,
+Account Closed or Transferred (Account Closed or Transferred), Miscellaneous- Dormant
+A/c (No Transactions for last 6 Months) (Miscellaneous- Dormant A/c (No Transactions for
+last 6 Months), No Such Account (No Such Account)).
+For success status, there are 2 cases as 100% name match and less than 100% name match.
+For 100% name match cases, the applications can be freezed directly.

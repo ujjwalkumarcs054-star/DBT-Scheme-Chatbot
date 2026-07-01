@@ -1,0 +1,11 @@
+BMS Citizen Level Maker Manual
+User Manual for Beneficiary Management System for Scheme
+“Financial Assistance to poor Minority patient under Nucleus Budget
+Scheme (FY 2024/25)”
+BMS Citizen Level Maker Manual
+Live / Production URL: https://bms.tripura.gov.in/bms/
+1. User Registration & Login:
+There are 3 types of Login module in BMS portal, i.e., Citizen Login, Department
+Login & Admin Login which Citizen/beneficiary will find after visiting the
+URL: https://bms.tripura.gov.in/bms/. After visiting this URL, Citizen has to click
+the Citizen Login option:

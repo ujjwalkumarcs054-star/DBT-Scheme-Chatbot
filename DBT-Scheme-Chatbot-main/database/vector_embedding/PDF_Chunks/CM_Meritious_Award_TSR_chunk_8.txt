@@ -1,0 +1,5 @@
+Marksheet,Bonafide certificate,Admit Card,Madhyamik Passing certificate
+,Selected List of CM meritorious award and other additional information i.e
+MadhyamikPassingYear,TotalMarks,Percentage,Board(TBSC,CBSC,ICSE),
+Examination Name,Marks obtained,Grade,Position and other required
+details.

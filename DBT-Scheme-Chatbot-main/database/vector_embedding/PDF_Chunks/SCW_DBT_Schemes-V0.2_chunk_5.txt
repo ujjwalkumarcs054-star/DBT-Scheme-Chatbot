@@ -1,0 +1,15 @@
+Domicile is proved from RC, no need to upload document.
+
+May fetch SC certificate from e-District application when integrated. Meanwhile, SC certificate to be uploaded.
+
+May fetch income certificate from e-District application when integrated. Meanwhile, income certificate to be uploaded.
+
+Medical history (prescription from Govt. hospital, medicine bills, diagnostic bills etc.) or referral to outside State for better treatment.
+
+Online Form:
+
+* Should be editable at Approver level.
+
+4) Scheme: Pre-Matric Scholarship Class VI to VIII for SC Students.
+
+Eligibility (as per guidelines):

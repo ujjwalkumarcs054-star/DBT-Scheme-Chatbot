@@ -1,0 +1,3 @@
+When after applicant Login into their account, they will find the option to
+resubmit the defected application with a proper reason/requirement from
+Checker. Then they have to click the Proceed button there.

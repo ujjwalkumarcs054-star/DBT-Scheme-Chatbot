@@ -1,0 +1,2 @@
+5) Photograph. (image format i.e.jpg/jpeg/png ).
+N.B.: File size should not be more than 2MB

@@ -1,0 +1,4 @@
+a. Bank Passbook. (File Format: pdf)
+b. Result published by SCERT. (File Format: pdf)
+c. Photograph. (Image format i.e. jpg/jpeg/png ).
+N.B.: File size should not be more than 2MB

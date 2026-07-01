@@ -1,0 +1,18 @@
+22. Course Name (MBBS / BDS/ BHMS / | 23 Expected date of completion of the
+BAMS) Course
+24 Studying in Year (1* / 29/3" /4"/5") | 25 Percentage of Marks Secured in Last
+
+Exam
+
+LT eee
+
+Renewal
+SI.No | Field SI.No | Field
+
+‘ :
+
+Common Fields
+
+po _____ Corn eS
+1 BMS Application ID (fetch below fields in editable manner)
+Z. Name 3 Father’s Name

@@ -1,0 +1,29 @@
+DBT Schemes of SC Welfare Department
+
+1) Scheme: Dr. B.R. Ambedkar Merit Award
+
+Eligibility:
+
+Domicile of Tripura.
+
+Belongs to SC community.
+
+Studying in Class VI to XII in any school within Tripura.
+
+Secured at least 60% marks while promoting to next class.
+
+Benefits:
+
+Frequency: one time per year.
+
+Proposed Workflow:
+
+Maker: Student or SDWO
+
+Checker: DWO
+
+Approver: SC Welfare Department
+
+Supporting Documents for online application:
+
+1. As BMS is ration card based system, verifying with RC database will confirm domicile status. No need to upload document.

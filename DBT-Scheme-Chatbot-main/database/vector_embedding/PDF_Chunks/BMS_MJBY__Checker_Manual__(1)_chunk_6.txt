@@ -1,0 +1,8 @@
+9. Freeze list will have 2 options, Unfreeze Beneficiary (to send back to previous list( and Esign
+Beneficiary (to approve and send to approver).
+10. For the applications which are showing less than 100% name match, cannot be freezed
+directly because the check box will not be available for those cases.
+There will not be any check box for those cases.
+
+11. To verify such cases, go to Menu and select Account Validation Status. Select scheme,
+Financial Year and search.

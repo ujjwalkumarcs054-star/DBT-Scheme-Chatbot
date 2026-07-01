@@ -1,0 +1,16 @@
+16 IFS Code 17 Photograph
+Scheme Specific Fields
+18 NSP Registration ID (fetch 19 Scheme Name (fetch from NSP)
+renewed NSP data)
+20 Current Institute Name (fetch 21 Course Name (fetch from NSP)
+from NSP)
+22 Presently Studying in Year (fetch 23 Income (Rs.) / Annum
+from NSP)
+No supporting document is required for 2nd year.
+3) Scheme: Dr. B.R Ambedkar Gold Medal Award for OBC
+Eligibility:
+i) Belongs to OBC community
+ii) Secured 1st to 10th position in Madhyamik or H.S. (+2) under TBSE.
+Benefits:
+i) Merit Award of Rs. 25,000/-
+ii) Gold Medal (equivalent amount may be uploaded in Legacy data)

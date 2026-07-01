@@ -1,0 +1,2 @@
+the mobile number/Email Id→ One OTP will be sent to the given mobile
+number →Create a new Password /Change the Password.

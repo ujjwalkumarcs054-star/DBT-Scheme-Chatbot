@@ -1,0 +1,15 @@
+SCA to TSS (Special Central Assistance to
+Tribal Sub Scheme)
+Supporting Document:
+1. As BMS is ration card-based system, only (a) Clause above may be considered.
+System will capture the RC no. and map beneficiary with RC member ID. No need to
+upload document.
+2.Following Documents required to be uploaded
+ Ra(cid:415)on Card
+ Passport Size Photo (Mandatory)
+ Educa(cid:415)onal qualifica(cid:415)on documents
+ Bank Passbook
+
+ASSISTED MODE:-Entry Process for
+Department Level Nodal Officer
+(Maker) Manual

@@ -1,0 +1,23 @@
+Scheme Specific Information
+
+Institutes/Colleges :* (Other Institute Name (if selected Other) :
+Please Select .
+Date of Admission :* dd/mm/yyyy S| Date of Commencement of the Course :*| dd /mm /yyyy |
+
+Expected date completion of the Course
+
+ 
+
+dd/mm/yyyy C5 | Percentage of Marks Secured in Last Examination :*
+
+Payment Related information
+
+Hosteller or not :* Qualification ( Graduation to Post- Graduation) ="
+
+~Please Select "| | Please Select-~
+
+x
+
+Click Here
+
+Pena sere ur Nee)

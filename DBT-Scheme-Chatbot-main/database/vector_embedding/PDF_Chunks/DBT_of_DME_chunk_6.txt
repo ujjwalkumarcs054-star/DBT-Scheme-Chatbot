@@ -1,0 +1,19 @@
+fg dE SSS 5S eel
+
+Common Fields
+
+ 
+
+(ee eS
+1 Ration Card No.
+4 Mother’s Name 5 Gender
+6 Social Category [7__| Date of Birth
+8 District 9 Sub-division
+10 Block 11 GP/Ward/VC
+12 Pin Code 13 Bank Account No.
+14 Name as per Bank Passbook 15 Bank Name
+16 IFS Code 17: Photograph
+Scheme Specific Fields
+18. Institution Name (master list of 19 Name of Institute (only for Other)
+institutes in Tripura / Other)
+20 Date of Admission 21 Date of Commencement of the Course

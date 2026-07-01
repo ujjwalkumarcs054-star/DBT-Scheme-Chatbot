@@ -1,0 +1,7 @@
+of Admission, Date of Commencement of the Course, Expected date completion
+of the Course, Percentage of Marks Secured) & Payment Related Information
+(Hosteller or not, Qualification), applicants have to press “Next” button to
+proceed for final submission of application in BMS portal.
+4. Final Submission Page: Now after enrollment, a preview of the application
+of that scheme will be visible to citizen. Where citizen will find all his/her details
+which he/she filled up during enrollment on that particular scheme of the
